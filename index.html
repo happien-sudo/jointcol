@@ -1023,6 +1023,70 @@
             {/* ======================= TAB 1: 홈 대시보드 ======================= */}
             {activeTab === 'home' && (
               <div>
+                {/* Hero Section */}
+                <section className="relative overflow-hidden pt-8 pb-12 md:pt-12 md:pb-16 border-b border-warm-border/60 bg-gradient-to-b from-[#FAF7F2] via-warm-sand/50 to-[#FAF7F2]">
+                  <div className="absolute inset-0 opacity-40 pointer-events-none bg-[radial-gradient(#C2A38A_1px,transparent_1px)] [background-size:24px_24px]"></div>
+                  
+                  <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                    {/* 공동교육과정 소개 보드 */}
+                    <div className="bg-warm-card rounded-3xl border border-latte-300 shadow-soft-lg p-6 sm:p-8 md:p-10">
+                      <div className="space-y-7 text-sm md:text-base text-warm-textMain">
+                        {/* 1. 공동교육과정이란? */}
+                        <div>
+                          <h3 className="text-base md:text-lg font-extrabold text-warm-textMain flex items-center gap-2 mb-3">
+                            <span className="w-6 h-6 rounded-lg bg-latte-700 text-white text-xs font-bold flex items-center justify-center shrink-0">1</span>
+                            <span>공동교육과정이란?</span>
+                          </h3>
+                          <div className="overflow-hidden rounded-2xl border border-latte-300 bg-[#FDFBF7]">
+                            <table className="w-full text-xs sm:text-sm border-collapse">
+                              <tbody className="divide-y divide-latte-200">
+                                <tr>
+                                  <th className="w-20 sm:w-28 py-3.5 px-3 bg-[#F3ECE1] font-bold text-latte-900 text-center border-r border-latte-200">
+                                    개념
+                                  </th>
+                                  <td className="py-3.5 px-4 text-warm-textMain leading-relaxed">
+                                    학생들의 과목 선택권을 보장하기 위해 학교 간 상호 협력하여 운영교를 지정하고, 2개 이상의 학교 학생이 공동으로, 오프라인 또는 온라인 형태로 모여서 함께 개설 과목을 수강하는 교육과정
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th className="py-3.5 px-3 bg-[#F3ECE1] font-bold text-latte-900 text-center border-r border-latte-200">
+                                    특징
+                                  </th>
+                                  <td className="py-3.5 px-4 text-warm-textMain leading-relaxed space-y-1">
+                                    <p>• <strong>학교생활기록부의 “교과학습발달상황”에 기록되는 정규교과목임.</strong></p>
+                                    <p>• <strong>학업성적관리시행지침에 따라 성적 처리(‘석차등급’란에는 ‘·’을 입력함)</strong></p>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th className="py-3.5 px-3 bg-[#F3ECE1] font-bold text-latte-900 text-center border-r border-latte-200">
+                                    운영
+                                  </th>
+                                  <td className="py-3.5 px-4 text-warm-textMain leading-relaxed">
+                                    • <strong>온라인, 오프라인 공동교육과정으로 운영하며, 과목별 이수학점이 다르므로 확인 후 신청</strong>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+
+                        {/* 2. 운영기간 */}
+                        <div>
+                          <div className="p-4 rounded-2xl bg-[#F7F1E8]/80 border border-latte-200">
+                            <h3 className="text-base font-extrabold text-warm-textMain flex items-center gap-2 mb-1.5">
+                              <span className="w-6 h-6 rounded-lg bg-latte-700 text-white text-xs font-bold flex items-center justify-center shrink-0">2</span>
+                              <span>운영기간</span>
+                            </h3>
+                            <p className="text-sm md:text-base font-bold text-latte-900 pl-8">
+                              2027학년도 1학기
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
                 {/* 수강생 필수 학사 준칙 및 유의사항 섹션 */}
                 <section className="py-12 md:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                   <div className="mb-8 text-center sm:text-left">
